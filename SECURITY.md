@@ -4,7 +4,7 @@ The Governed Runtime Standards define documents whose purpose is to be trusted a
 
 ## Reporting a vulnerability
 
-Please report suspected vulnerabilities privately by email to **security@renly.ai**, with "governed-runtime-standards" in the subject line. Do not open a public issue, pull request or discussion for a suspected vulnerability.
+Please report suspected vulnerabilities privately by email to **security@lanoty.ai**, with "governed-runtime-standards" in the subject line. Do not open a public issue, pull request or discussion for a suspected vulnerability.
 
 Please include:
 
@@ -35,7 +35,7 @@ In scope:
 Out of scope:
 
 - the published test keys in [`test-vectors/`](test-vectors), which are public by design;
-- vulnerabilities in products that implement these standards, including Renly's own products. Report those to the product's vendor; for Renly, the contact is published at https://renly.ai/.well-known/security.txt.
+- vulnerabilities in products that implement these standards, including Lanoty's own products. Report those to the product's vendor; for Lanoty, the contact is published at https://lanoty.ai/.well-known/security.txt.
 
 ## Supported versions
 

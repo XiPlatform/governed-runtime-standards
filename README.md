@@ -30,9 +30,9 @@ Each specification defines three cumulative conformance levels, so that an imple
 
 All three specifications are at **version 1.0, Working Draft**, first published on 3 September 2026. The field set and conformance rules of version 1.0 are frozen: version 1.0 receives errata and clarifications only, and proposals for a later version are welcome. See the change history at the end of each specification and [CHANGELOG.md](CHANGELOG.md).
 
-The standards are published and maintained by Renly (XiPlatform Pty Ltd, Australia). They have not been developed or endorsed by a standards development organisation; [GOVERNANCE.md](GOVERNANCE.md) describes how decisions are made, the stability policy, and how the standards would move to a neutral home.
+The standards are published and maintained by Lanoty (XiPlatform Pty Ltd, Australia). They have not been developed or endorsed by a standards development organisation; [GOVERNANCE.md](GOVERNANCE.md) describes how decisions are made, the stability policy, and how the standards would move to a neutral home.
 
-Overview pages are published at [renly.ai/standards](https://renly.ai/standards). The schemas are published at [renly.ai/spec/action-provenance/1.0/schema.json](https://renly.ai/spec/action-provenance/1.0/schema.json) and [renly.ai/spec/action-approval/1.0/schema.json](https://renly.ai/spec/action-approval/1.0/schema.json).
+Overview pages are published at [lanoty.ai/standards](https://lanoty.ai/standards). The schemas are published at [lanoty.ai/spec/action-provenance/1.0/schema.json](https://lanoty.ai/spec/action-provenance/1.0/schema.json) and [lanoty.ai/spec/action-approval/1.0/schema.json](https://lanoty.ai/spec/action-approval/1.0/schema.json).
 
 ## Who these standards are for
 
@@ -121,7 +121,7 @@ What the library does, and does not do:
 
 ## Conformance and implementations
 
-Conformance is self-declared per specification and level; there is no certification programme. Implementation reports are collected in [`conformance/`](conformance), which describes the report format, how to test a claim, and how to submit a report by pull request. Renly, the maintainer, is implementing the standards in its runtime and claims no conformance level yet; its status is in [conformance/implementations/renly.md](conformance/implementations/renly.md), and any conformance report it publishes is held to the same format as any other.
+Conformance is self-declared per specification and level; there is no certification programme. Implementation reports are collected in [`conformance/`](conformance), which describes the report format, how to test a claim, and how to submit a report by pull request. Lanoty, the maintainer, is implementing the standards in its runtime and claims no conformance level yet; its status is in [conformance/implementations/lanoty.md](conformance/implementations/lanoty.md), and any conformance report it publishes is held to the same format as any other.
 
 ## Repository layout
 
@@ -151,4 +151,4 @@ The specifications, schemas, reference implementation, test vectors and examples
 
 To cite the standards, use the metadata in [CITATION.cff](CITATION.cff) (GitHub shows it as "Cite this repository"), or:
 
-> Renly (XiPlatform Pty Ltd). *Governed Runtime Standards*, version 1.0: Action Provenance Record, Action Approval Attestation and Governed Runtime Profile. 2026. https://github.com/XiPlatform/governed-runtime-standards
+> Lanoty (XiPlatform Pty Ltd). *Governed Runtime Standards*, version 1.0: Action Provenance Record, Action Approval Attestation and Governed Runtime Profile. 2026. https://github.com/XiPlatform/governed-runtime-standards

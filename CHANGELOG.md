@@ -30,7 +30,7 @@ Version 1.0 of the three specifications was first published on 2026-09-03. This 
 ### Changed
 
 - The specifications are restructured into a conventional standards layout and renumbered. Each specification's change history maps the old section numbers to the new ones.
-- Implementation statements are no longer part of the specifications. The sections previously titled "Conformance statement for Renly" are removed, and those statements are withdrawn. Renly's implementation status is in `conformance/implementations/renly.md`: Renly is implementing the standards and claims no conformance level.
+- Implementation statements are no longer part of the specifications. The sections previously titled "Conformance statement for Lanoty" are removed, and those statements are withdrawn. Lanoty's implementation status is in `conformance/implementations/lanoty.md`: Lanoty is implementing the standards and claims no conformance level.
 - The Governed Runtime Profile's audit procedure is renamed "Conformance review procedure" and states its scope, prerequisites and expected effort. Its steps are unchanged.
 - Examples use a neutral evaluator name (`semantic`) and a neutral extension namespace (`com.example`).
 - The JSON Schema for the Action Provenance Record uses `com.example` as the example namespace in the description of `extensions`. The description is not used in validation.

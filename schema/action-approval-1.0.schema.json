@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://renly.ai/spec/action-approval/1.0/schema.json",
+  "$id": "https://lanoty.ai/spec/action-approval/1.0/schema.json",
   "title": "Action Approval Attestation",
   "description": "A verifiable statement that an identified approver permitted (or refused) a specific proposed action by an AI agent, bound to the exact proposal by digest, with a defined scope and constraints. Version 1.0.",
   "type": "object",

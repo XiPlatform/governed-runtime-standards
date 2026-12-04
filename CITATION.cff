@@ -5,12 +5,12 @@ type: software
 version: "1.0.0"
 date-released: "2026-10-15"
 authors:
-  - name: "Renly (XiPlatform Pty Ltd)"
+  - name: "Lanoty (XiPlatform Pty Ltd)"
     country: AU
-    website: "https://renly.ai"
+    website: "https://lanoty.ai"
 license: Apache-2.0
 repository-code: "https://github.com/XiPlatform/governed-runtime-standards"
-url: "https://renly.ai/standards"
+url: "https://lanoty.ai/standards"
 abstract: >-
   Open specifications for recording what AI agents do and on whose authority.
   The Action Provenance Record is a sealed, verifiable record of one action

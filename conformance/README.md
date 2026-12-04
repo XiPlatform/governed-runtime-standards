@@ -91,6 +91,6 @@ A template for a report:
 
 | Implementation | Implementer | Action Provenance Record | Action Approval Attestation | Governed Runtime Profile | Report |
 |---|---|---|---|---|---|
-| Renly | Renly (XiPlatform Pty Ltd, Australia), maintainer of these standards | Implementing; no level claimed | Implementing; no level claimed | Implementing; no level claimed | [Implementation status](implementations/renly.md) |
+| Lanoty | Lanoty (XiPlatform Pty Ltd, Australia), maintainer of these standards | Implementing; no level claimed | Implementing; no level claimed | Implementing; no level claimed | [Implementation status](implementations/lanoty.md) |
 
 The reference implementation in [`src/`](../src) is a library, not a runtime. It produces and checks documents at every level of the two document specifications, using keyed MACs; it makes no Governed Runtime Profile claim.

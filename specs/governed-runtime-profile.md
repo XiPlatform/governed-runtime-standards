@@ -9,9 +9,9 @@
 | This revision | 2026-10-15 |
 | First published | 2026-09-03 |
 | Latest version | https://github.com/XiPlatform/governed-runtime-standards/blob/main/specs/governed-runtime-profile.md |
-| Overview page | https://renly.ai/spec/governed-runtime-profile |
-| Editor | Saif Ehsan (Renly) |
-| Publisher | Renly (XiPlatform Pty Ltd, Australia) |
+| Overview page | https://lanoty.ai/spec/governed-runtime-profile |
+| Editor | Saif Ehsan (Lanoty) |
+| Publisher | Lanoty (XiPlatform Pty Ltd, Australia) |
 | Feedback | https://github.com/XiPlatform/governed-runtime-standards/issues |
 | Licence | Apache License 2.0 |
 | Companion specifications | [Action Provenance Record 1.0](action-provenance.md), [Action Approval Attestation 1.0](action-approval.md) |
@@ -20,7 +20,7 @@
 
 This section describes the status of this document at the time of its publication.
 
-This document is version 1.0 of the Governed Runtime Profile, one of the three Governed Runtime Standards. It is a Working Draft published by Renly (XiPlatform Pty Ltd) under the process described in [GOVERNANCE.md](../GOVERNANCE.md). It has not been developed or endorsed by a standards development organisation.
+This document is version 1.0 of the Governed Runtime Profile, one of the three Governed Runtime Standards. It is a Working Draft published by Lanoty (XiPlatform Pty Ltd) under the process described in [GOVERNANCE.md](../GOVERNANCE.md). It has not been developed or endorsed by a standards development organisation.
 
 The guarantees and conformance levels of version 1.0 are frozen. This version is changed only by errata and clarifications, which do not change the specification identifier and are listed in [Appendix A](#appendix-a-change-history) and in [CHANGELOG.md](../CHANGELOG.md). Proposals for a later version are welcome.
 
@@ -255,9 +255,9 @@ This section is informative. This profile does not replace security or AI manage
 
 ### 9.1 Normative References
 
-**[AAA]** Renly, "Action Approval Attestation", version 1.0, [`specs/action-approval.md`](action-approval.md).
+**[AAA]** Lanoty, "Action Approval Attestation", version 1.0, [`specs/action-approval.md`](action-approval.md).
 
-**[APR]** Renly, "Action Provenance Record", version 1.0, [`specs/action-provenance.md`](action-provenance.md).
+**[APR]** Lanoty, "Action Provenance Record", version 1.0, [`specs/action-provenance.md`](action-provenance.md).
 
 **[RFC2119]** Bradner, S., "Key words for use in RFCs to Indicate Requirement Levels", BCP 14, RFC 2119, March 1997, <https://www.rfc-editor.org/info/rfc2119>.
 
@@ -291,7 +291,7 @@ This appendix is informative.
 Changes in the revision of 2026-10-15:
 
 - **Structure.** Reorganised into Status of This Document, Abstract, Introduction, Conventions and Terminology, the guarantees, Conformance, the review procedure, Security Considerations, Privacy Considerations, and References split into normative and informative. Sections were renumbered: the guarantees are now section 3 (were 4), conformance levels section 4.1 (was 5), the conformance statement section 4.3 (was 6), the review procedure section 5 (was 7).
-- **Implementation statement removed.** The section "Conformance statement for Renly" (was section 9) is removed. Implementation reports and statuses are kept outside the specifications, in the `conformance/` directory [IMPLEMENTATIONS].
+- **Implementation statement removed.** The section "Conformance statement for Lanoty" (was section 9) is removed. Implementation reports and statuses are kept outside the specifications, in the `conformance/` directory [IMPLEMENTATIONS].
 - **Clarification GRP-1.0-C1 (requirements notation).** BCP 14 now cites RFC 8174 together with RFC 2119: the key words are normative only in capitals.
 - **Erratum GRP-1.0-E1 (GR-4 and GR-9).** The text used "MAY" in negative sentences ("No side-effecting action MAY execute", "No request MAY read or write"), a construction BCP 14 does not define. Both are restated with "MUST NOT". The meaning is unchanged.
 - **Clarification GRP-1.0-C2 (section 5).** The audit procedure (previously section 7) is renamed "Conformance review procedure", marked informative, and given a stated scope, prerequisites and expected effort. Its steps are unchanged.

@@ -9,10 +9,10 @@
 | This revision | 2026-10-15 |
 | First published | 2026-09-03 |
 | Latest version | https://github.com/XiPlatform/governed-runtime-standards/blob/main/specs/action-provenance.md |
-| Overview page | https://renly.ai/spec/action-provenance |
-| Schema (normative) | [`schema/action-provenance-1.0.schema.json`](../schema/action-provenance-1.0.schema.json), published at https://renly.ai/spec/action-provenance/1.0/schema.json |
-| Editor | Saif Ehsan (Renly) |
-| Publisher | Renly (XiPlatform Pty Ltd, Australia) |
+| Overview page | https://lanoty.ai/spec/action-provenance |
+| Schema (normative) | [`schema/action-provenance-1.0.schema.json`](../schema/action-provenance-1.0.schema.json), published at https://lanoty.ai/spec/action-provenance/1.0/schema.json |
+| Editor | Saif Ehsan (Lanoty) |
+| Publisher | Lanoty (XiPlatform Pty Ltd, Australia) |
 | Feedback | https://github.com/XiPlatform/governed-runtime-standards/issues |
 | Licence | Apache License 2.0 |
 | Companion specifications | [Action Approval Attestation 1.0](action-approval.md), [Governed Runtime Profile 1.0](governed-runtime-profile.md) |
@@ -21,7 +21,7 @@
 
 This section describes the status of this document at the time of its publication.
 
-This document is version 1.0 of the Action Provenance Record specification, one of the three Governed Runtime Standards. It is a Working Draft published by Renly (XiPlatform Pty Ltd) under the process described in [GOVERNANCE.md](../GOVERNANCE.md). It has not been developed or endorsed by a standards development organisation.
+This document is version 1.0 of the Action Provenance Record specification, one of the three Governed Runtime Standards. It is a Working Draft published by Lanoty (XiPlatform Pty Ltd) under the process described in [GOVERNANCE.md](../GOVERNANCE.md). It has not been developed or endorsed by a standards development organisation.
 
 The members, enumerations and conformance rules of version 1.0 are frozen. This version is changed only by errata and clarifications, which do not change the specification identifier and are listed in [Appendix A](#appendix-a-change-history) and in [CHANGELOG.md](../CHANGELOG.md). Proposals for a later version are welcome.
 
@@ -365,7 +365,7 @@ Sealed forms of these records, with computed digests and MACs under a published 
 
 ### 14.1 Normative References
 
-**[APR-SCHEMA]** Renly, "Action Provenance Record 1.0 JSON Schema", `schema/action-provenance-1.0.schema.json`, <https://renly.ai/spec/action-provenance/1.0/schema.json>.
+**[APR-SCHEMA]** Lanoty, "Action Provenance Record 1.0 JSON Schema", `schema/action-provenance-1.0.schema.json`, <https://lanoty.ai/spec/action-provenance/1.0/schema.json>.
 
 **[ECMA-262]** Ecma International, "ECMAScript 2026 Language Specification", ECMA-262, 17th edition, June 2026, <https://ecma-international.org/publications-and-standards/standards/ecma-262/>.
 
@@ -389,13 +389,13 @@ Sealed forms of these records, with computed digests and MACs under a published 
 
 ### 14.2 Informative References
 
-**[AAA]** Renly, "Action Approval Attestation", version 1.0, [`specs/action-approval.md`](action-approval.md).
+**[AAA]** Lanoty, "Action Approval Attestation", version 1.0, [`specs/action-approval.md`](action-approval.md).
 
 **[AGENT-CAPSULE]** Mih, S., "An Agent Action Capsule Profile for SCITT", Internet-Draft draft-mih-scitt-agent-action-capsule-05, September 2026, work in progress, <https://datatracker.ietf.org/doc/draft-mih-scitt-agent-action-capsule/>.
 
 **[C2PA]** Coalition for Content Provenance and Authenticity, "Content Credentials: C2PA Technical Specification", version 2.4, April 2026, <https://spec.c2pa.org/specifications/specifications/2.4/specs/C2PA_Specification.html>.
 
-**[GRP]** Renly, "Governed Runtime Profile", version 1.0, [`specs/governed-runtime-profile.md`](governed-runtime-profile.md).
+**[GRP]** Lanoty, "Governed Runtime Profile", version 1.0, [`specs/governed-runtime-profile.md`](governed-runtime-profile.md).
 
 **[IMPLEMENTATIONS]** Governed Runtime Standards, "Conformance and implementation reports", [`conformance/README.md`](../conformance/README.md).
 
@@ -433,7 +433,7 @@ This appendix is informative.
 Changes in the revision of 2026-10-15:
 
 - **Structure.** Reorganised into Status of This Document, Abstract, Introduction, Conventions and Terminology, the normative body, Conformance, Security Considerations, Privacy Considerations, Relationship to Other Work, and References split into normative and informative. Sections were renumbered: the record is now section 3 (was 5), correlation section 4 (was 7), canonical form section 5 (was 8), integrity section 6 (was 9), conformance levels section 7.2 (was 6).
-- **Implementation statement removed.** The section "Conformance statement for Renly" (was section 15) is removed. Implementation reports and statuses are kept outside the specifications, in the `conformance/` directory [IMPLEMENTATIONS].
+- **Implementation statement removed.** The section "Conformance statement for Lanoty" (was section 15) is removed. Implementation reports and statuses are kept outside the specifications, in the `conformance/` directory [IMPLEMENTATIONS].
 - **Clarification APR-1.0-C1 (requirements notation).** BCP 14 now cites RFC 8174 together with RFC 2119: the key words are normative only in capitals.
 - **Clarification APR-1.0-C2 (section 3.2).** `action.kind` MUST be a registered value or begin with `x-`. This states as a requirement the open-vocabulary rule of principle 4, as the reference implementation has applied it at Level 1 since version 1.0.
 - **Clarification APR-1.0-C3 (section 5).** Removing the `integrity` member applies to records and attestations only. Other content digested with the canonical procedure, such as tool arguments, keeps every member, so that a member named `integrity` cannot escape an `argsDigest`.

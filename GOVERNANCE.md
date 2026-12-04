@@ -11,12 +11,12 @@ This governance covers the contents of this repository:
 - the reference implementation in [`src/`](src), the test suite, the test vectors and the examples;
 - the conformance directory in [`conformance/`](conformance), which is informative.
 
-The standards are published under the Apache License 2.0 by Renly (XiPlatform Pty Ltd, Australia), which is also implementing them in its own agent runtime. The process below is designed so that this relationship is visible and does not decide outcomes on its own.
+The standards are published under the Apache License 2.0 by Lanoty (XiPlatform Pty Ltd, Australia), which is also implementing them in its own agent runtime. The process below is designed so that this relationship is visible and does not decide outcomes on its own.
 
 ## Roles
 
-- **Editors** are responsible for the text of the specifications and the schemas. They triage issues, decide on errata, clarifications and proposals, and publish revisions. The current editor is Saif Ehsan (Renly).
-- **Maintainers** are responsible for the reference implementation, the test suite, the test vectors, continuous integration and the repository. The current maintainer is Renly (XiPlatform Pty Ltd).
+- **Editors** are responsible for the text of the specifications and the schemas. They triage issues, decide on errata, clarifications and proposals, and publish revisions. The current editor is Saif Ehsan (Lanoty).
+- **Maintainers** are responsible for the reference implementation, the test suite, the test vectors, continuous integration and the repository. The current maintainer is Lanoty (XiPlatform Pty Ltd).
 - **Contributors** are anyone who opens an issue, comments, or submits a pull request.
 - **Implementers** are organisations or individuals who implement one or more of the specifications, and may submit an implementation report (see [`conformance/`](conformance)).
 
@@ -64,7 +64,7 @@ A member, value or feature is deprecated in a minor version, with a note in the 
 
 ### Schemas and identifiers
 
-The schema for a version is published at a stable URL (for example `https://renly.ai/spec/action-provenance/1.0/schema.json`) and changes only through an erratum recorded in the change history.
+The schema for a version is published at a stable URL (for example `https://lanoty.ai/spec/action-provenance/1.0/schema.json`) and changes only through an erratum recorded in the change history.
 
 ### Reference implementation
 

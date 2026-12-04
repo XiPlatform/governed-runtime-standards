@@ -30,10 +30,10 @@ const check = (type: DocType, doc: unknown) => {
 describe('schemas', () => {
   it('are JSON Schema 2020-12 documents with the published identifiers', () => {
     expect(provenanceSchema.$schema).toBe('https://json-schema.org/draft/2020-12/schema');
-    expect(provenanceSchema.$id).toBe('https://renly.ai/spec/action-provenance/1.0/schema.json');
+    expect(provenanceSchema.$id).toBe('https://lanoty.ai/spec/action-provenance/1.0/schema.json');
     expect(provenanceSchema.properties.spec.const).toBe('action-provenance/1.0');
     expect(approvalSchema.$schema).toBe('https://json-schema.org/draft/2020-12/schema');
-    expect(approvalSchema.$id).toBe('https://renly.ai/spec/action-approval/1.0/schema.json');
+    expect(approvalSchema.$id).toBe('https://lanoty.ai/spec/action-approval/1.0/schema.json');
     expect(approvalSchema.properties.spec.const).toBe('action-approval/1.0');
   });
 });

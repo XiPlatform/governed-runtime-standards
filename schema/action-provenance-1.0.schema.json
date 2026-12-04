@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://renly.ai/spec/action-provenance/1.0/schema.json",
+  "$id": "https://lanoty.ai/spec/action-provenance/1.0/schema.json",
   "title": "Action Provenance Record",
   "description": "A verifiable record of one action taken by or through an AI agent: who requested it, which agent and model acted, what policy decided, who approved it, what it did, and what happened. Version 1.0.",
   "type": "object",

@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Reference implementation of the Governed Runtime Standards: the Action Provenance Record, the Action Approval Attestation, and the Governed Runtime Profile. Verifiable records of what an AI agent did, and on whose authority.",
   "license": "Apache-2.0",
-  "author": "Renly (XiPlatform Pty Ltd)",
+  "author": "Lanoty (XiPlatform Pty Ltd)",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -56,7 +56,7 @@
   "bugs": {
     "url": "https://github.com/XiPlatform/governed-runtime-standards/issues"
   },
-  "homepage": "https://renly.ai/standards",
+  "homepage": "https://lanoty.ai/standards",
   "devDependencies": {
     "@types/node": "^24.0.0",
     "ajv": "^8.20.0",
